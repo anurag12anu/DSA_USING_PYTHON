@@ -4,7 +4,7 @@ class Node:
         self.item=item
         self.next=next
         
-class SSL:
+class SLL:
     def __init__(self,start=None):
         self.start=start
     def is_empty(self):
@@ -84,13 +84,18 @@ class SLLIterable:
         
         
 # driver Code
-mylist=SSL()
+mylist=SLL()
 mylist.insert_at_start(20)
 mylist.insert_at_start(10)
 mylist.insert_at_last(30)
 mylist.insert_after(mylist.search(20),25)
 
 mylist.delete_item(30)
+import time
+
+print("Linked List Running...")
+
+time.sleep(40)
 
 
 for x in mylist:
