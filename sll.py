@@ -93,9 +93,7 @@ mylist.insert_after(mylist.search(20),25)
 mylist.delete_item(30)
 import time
 
-print("Linked List Running...")
 
-time.sleep(40)
 
 
 for x in mylist:
